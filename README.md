@@ -70,8 +70,7 @@ Anantha Lakshmi Institute of Technology and Sciences
 📫 Connect With Me
 
 - GitHub: "karanamsupraja" (https://github.com/karanamsupraja)
-- Mail :  "karanamsupraja84@gmail.com"
-- contact : "9052209509"
+- Mail :  "karanamsupraja84@gmail.com
 - LinkedIn: "Connect with me" (https://www.linkedin.com/in/karanam-supraja-291b93348/)
 
 ---
